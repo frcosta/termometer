@@ -1,0 +1,2 @@
+# termometer
+Termometer Class
